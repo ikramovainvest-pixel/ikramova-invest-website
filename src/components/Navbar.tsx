@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import { LANGUAGE_OPTIONS, TRANSLATIONS } from '../data/translations';
+import { LANGUAGE_OPTIONS, SITE_ASSETS, TRANSLATIONS } from '../data/translations';
 import { Language } from '../types';
 import { BrandMark } from './BrandMark';
 
@@ -184,7 +184,7 @@ export function Navbar({ lang, onChangeLang }: NavbarProps) {
           className="pointer-events-auto shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-[10px] overflow-hidden shadow-lg hover:scale-105 transition-transform duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9A6E3A]"
         >
           <img
-            src="/assets/aistudio/image_e309be57.png"
+            src={SITE_ASSETS.whatsappIcon}
             alt="WhatsApp"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover scale-[1.58]"

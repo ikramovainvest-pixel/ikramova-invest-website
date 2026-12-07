@@ -12,30 +12,35 @@ import {
   ShippingMode,
 } from '../types';
 
-export const LOGO_SRC =
-  '/assets/aistudio/LOGO_WHITE_IKRAMOVA_page-0001-removebg-preview_84eb5756.png';
+const withBase = (path: string) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
+export const LOGO_SRC = withBase(
+  'assets/aistudio/LOGO_WHITE_IKRAMOVA_page-0001-removebg-preview_84eb5756.png'
+);
 
 export const SITE_ASSETS = {
-  heroPort: '/assets/aistudio/pexels-optically-challenged-13433786_07702f60.jpg',
-  heroPortPrevious: '/assets/aistudio/anastasios-antoniadis-AMXFr97d00c-unsplash_2c436a12.jpg',
-  apparelCard: '/assets/aistudio/junko-nakase-Q-72wa9-7Dg-unsplash_6f0fda0b.jpg',
-  apparelCardPrevious: '/assets/aistudio/irene-kredenets-dwKiHoqqxk8-unsplash_8fed0e26.jpg',
-  apparelShowroom: '/assets/aistudio/pexels-bertoli-38283677_5a1b7179.jpg',
+  heroPort: withBase('assets/aistudio/pexels-optically-challenged-13433786_07702f60.jpg'),
+  heroPortPrevious: withBase('assets/aistudio/anastasios-antoniadis-AMXFr97d00c-unsplash_2c436a12.jpg'),
+  apparelCard: withBase('assets/aistudio/junko-nakase-Q-72wa9-7Dg-unsplash_6f0fda0b.jpg'),
+  apparelCardPrevious: withBase('assets/aistudio/irene-kredenets-dwKiHoqqxk8-unsplash_8fed0e26.jpg'),
+  apparelShowroom: withBase('assets/aistudio/pexels-bertoli-38283677_5a1b7179.jpg'),
   apparelShowroomPrevious: wholesaleApparelImg,
-  spareParts: '/assets/aistudio/adem-percem-X0O5qtzQ91o-unsplash_bfb20999.jpg',
-  freightInspection: '/assets/aistudio/pexels-marcin-jozwiak-199600-2804929_ca12e5c3.jpg',
-  freightSummaryBg: '/assets/aistudio/anastasios-antoniadis-AMXFr97d00c-unsplash_2c436a12.jpg',
-  footwearShowcase: '/assets/aistudio/pexels-isaac-mitchell-278678383-15065463_a6527653.jpg',
+  spareParts: withBase('assets/aistudio/adem-percem-X0O5qtzQ91o-unsplash_bfb20999.jpg'),
+  freightInspection: withBase('assets/aistudio/pexels-marcin-jozwiak-199600-2804929_ca12e5c3.jpg'),
+  freightSummaryBg: withBase('assets/aistudio/anastasios-antoniadis-AMXFr97d00c-unsplash_2c436a12.jpg'),
+  footwearShowcase: withBase('assets/aistudio/pexels-isaac-mitchell-278678383-15065463_a6527653.jpg'),
   footwearShowcasePrevious: europeanLeatherImg,
-  sportFootwearShowcase: '/assets/aistudio/joshua-diaz-VpJNS_H_KHM-unsplash_941f0f60.jpg',
-  footerWorldMap: '/assets/aistudio/pexels-pixabay-41949_fb4823db.jpg',
-  footerWorldMapPrevious: '/assets/footer_world_map.jpg',
-  processSourcing: '/assets/aistudio/images_da21202a.jpg',
-  processSourcingPrevious: '/assets/aistudio/pexels-mandiri-abadi-396768996-15016523_b6d6bc89.jpg',
-  processInspection: '/assets/aistudio/pexels-tima-miroshnichenko-6169024_ad1abc4d.jpg',
-  processFreight: '/assets/aistudio/pexels-simon-r-minshall-1673444001-28438249_6ca152d6.jpg',
-  processCustoms: '/assets/aistudio/william-william-NndKt2kF1L4-unsplash_0dd295d2.jpg',
+  sportFootwearShowcase: withBase('assets/aistudio/joshua-diaz-VpJNS_H_KHM-unsplash_941f0f60.jpg'),
+  footerWorldMap: withBase('assets/aistudio/pexels-pixabay-41949_fb4823db.jpg'),
+  footerWorldMapPrevious: withBase('assets/footer_world_map.jpg'),
+  processSourcing: withBase('assets/aistudio/images_da21202a.jpg'),
+  processSourcingPrevious: withBase('assets/aistudio/pexels-mandiri-abadi-396768996-15016523_b6d6bc89.jpg'),
+  processInspection: withBase('assets/aistudio/pexels-tima-miroshnichenko-6169024_ad1abc4d.jpg'),
+  processFreight: withBase('assets/aistudio/pexels-simon-r-minshall-1673444001-28438249_6ca152d6.jpg'),
+  processCustoms: withBase('assets/aistudio/william-william-NndKt2kF1L4-unsplash_0dd295d2.jpg'),
   processCustomsPrevious: customsPortDeliveryImg,
+  whatsappIcon: withBase('assets/aistudio/image_e309be57.png'),
 } as const;
 
 export const LANGUAGE_OPTIONS: { code: Language; label: string }[] = [
@@ -611,7 +616,7 @@ export const TRANSLATIONS = {
     steps: [
       {
         num: '01.',
-        image: '/assets/aistudio/images_da21202a.jpg',
+        image: withBase('assets/aistudio/images_da21202a.jpg'),
         imagePosition: 'object-[center_32%]',
         title: {
           ar: 'تحديد المصادر ومطابقة المواصفات',
@@ -626,7 +631,7 @@ export const TRANSLATIONS = {
       },
       {
         num: '02.',
-        image: '/assets/aistudio/pexels-tima-miroshnichenko-6169024_ad1abc4d.jpg',
+        image: withBase('assets/aistudio/pexels-tima-miroshnichenko-6169024_ad1abc4d.jpg'),
         imagePosition: 'object-[center_22%]',
         title: {
           ar: 'المعاينة الفنية في بلد المنشأ',
@@ -641,7 +646,7 @@ export const TRANSLATIONS = {
       },
       {
         num: '03.',
-        image: '/assets/aistudio/pexels-simon-r-minshall-1673444001-28438249_6ca152d6.jpg',
+        image: withBase('assets/aistudio/pexels-simon-r-minshall-1673444001-28438249_6ca152d6.jpg'),
         imagePosition: 'object-[center_62%]',
         title: {
           ar: 'حجز الشحن وإعداد الوثائق',
@@ -656,7 +661,7 @@ export const TRANSLATIONS = {
       },
       {
         num: '04.',
-        image: '/assets/aistudio/william-william-NndKt2kF1L4-unsplash_0dd295d2.jpg',
+        image: withBase('assets/aistudio/william-william-NndKt2kF1L4-unsplash_0dd295d2.jpg'),
         imagePosition: 'object-[58%_center]',
         title: {
           ar: 'التنسيق الجمركي والتسليم',
