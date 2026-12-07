@@ -1,0 +1,6 @@
+{
+  "name": "إكراموفا أنفست | IKRAMOVA Invest",
+  "description": "منصة إكراموفا أنفست لاستيراد الملابس والأحذية وقطع الغيار وخدمات الشحن الدولي والمعاينة من مختلف دول العالم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
